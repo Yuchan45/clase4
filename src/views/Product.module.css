@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  gap: 20px;
+}
+
+.leftSection {
+  flex: 2;
+}
+
+.rightSection {
+  flex: 1;
+  min-width: 300px;
+}

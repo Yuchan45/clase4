@@ -1,0 +1,66 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Mark Zukerberg",
+      "network": "Facebook",
+      "networkUrl": "#",
+      "bio": "Knowing yourself is the beginning of all wisdom.",
+      "avatar": "https://i.pravatar.cc/120?img=12",
+      "gradientFrom": "#ff00a8",
+      "gradientTo": "#5b5bd6"
+    },
+    {
+      "id": 2,
+      "name": "Elon Musk",
+      "network": "X",
+      "networkUrl": "#", 
+      "bio": "Hola soy Elon Musk",
+      "avatar": "https://i.pravatar.cc/120?img=13",
+      "gradientFrom": "#ff00a8",
+      "gradientTo": "#5b5bd6"
+    },
+    {
+      "id": 3,
+      "name": "Jeff Bezos",
+      "network": "Amazon",
+      "networkUrl": "#",
+      "bio": "Hola soy Jeff Bezos",
+      "avatar": "https://i.pravatar.cc/120?img=14",
+      "gradientFrom": "#ff00a8",
+      "gradientTo": "#5b5bd6"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Teclado Mecánico RGB",
+      "description": "Switches Cherry MX Red",
+      "price": 129.99
+    },
+    {
+      "id": 2,
+      "name": "Mouse Gaming",
+      "description": "16000 DPI Sensor óptico",
+      "price": 79.99
+    },
+    {
+      "id": 3,
+      "name": "Monitor 27'",
+      "description": "144Hz 2K IPS",
+      "price": 299.99
+    },
+    {
+      "id": 4,
+      "name": "Auriculares Inalámbricos",
+      "description": "Cancelación de ruido activa",
+      "price": 149.99
+    },
+    {
+      "id": 5,
+      "name": "Webcam HD",
+      "description": "1080p 60fps con micrófono",
+      "price": 89.99
+    }
+  ]
+}
